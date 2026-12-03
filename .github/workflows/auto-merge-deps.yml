@@ -15,7 +15,7 @@ jobs:
     # have triggered the event, so that a human push to a bot branch or a
     # human reopen is not approved and merged unreviewed.
     if: github.actor == 'dependabot[bot]' || github.actor == 'renovate[bot]'
-    uses: netresearch/.github/.github/workflows/auto-merge-deps.yml@main
+    uses: lufox-digital/.github/.github/workflows/auto-merge-deps.yml@main
     with:
       merge-strategy: merge
     permissions:

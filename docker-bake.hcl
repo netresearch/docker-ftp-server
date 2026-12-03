@@ -20,7 +20,7 @@
 #
 # Consumers that need their own tag (e.g. a validation build in ci.yml) supply it
 # through the reusable workflow's `bake-set` input:
-#     bake-set: ftp-server.tags=ghcr.io/netresearch/docker-ftp-server:test
+#     bake-set: ftp-server.tags=ghcr.io/lufox-digital/docker-ftp-server:test
 # and, for a loadable single-arch image, `platforms: linux/amd64`.
 
 target "docker-metadata-action" {}

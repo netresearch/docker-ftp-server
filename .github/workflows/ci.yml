@@ -20,7 +20,7 @@ jobs:
   # centrally managed. External action versions are pinned inside
   # netresearch/.github and updated there, not in this repo.
   docker-ci:
-    uses: netresearch/.github/.github/workflows/docker-image-ci.yml@main
+    uses: lufox-digital/.github/.github/workflows/docker-image-ci.yml@main
     permissions:
       contents: read
       packages: write
@@ -49,14 +49,14 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Build Docker image
-        run: docker build -t ghcr.io/netresearch/docker-ftp-server:test .
+        run: docker build -t ghcr.io/lufox-digital/docker-ftp-server:test .
 
       - name: Start FTP server
         run: |
           docker run -d --name ftp-test \
             -e USERS=testuser:testpass123 \
             -p 21:21 \
-            ghcr.io/netresearch/docker-ftp-server:test
+            ghcr.io/lufox-digital/docker-ftp-server:test
 
       - name: Wait for FTP server to be ready
         run: |

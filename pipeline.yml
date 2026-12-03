@@ -18,7 +18,7 @@ resources:
   icon:                         docker
   check_every:                  10m
   source:
-    repository:                 ghcr.io/netresearch/docker-ftp-server
+    repository:                 ghcr.io/lufox-digital/docker-ftp-server
     username:                   ((GIT.NETRESEARCH_USER))
     password:                   ((GIT.NETRESEARCH_PASSWORD))
 
@@ -58,7 +58,7 @@ jobs:
         BUILDKIT_INLINE_CACHE:  "1"
       cache:                    true
       cache_from:
-        - ghcr.io/netresearch/docker-ftp-server:latest
+        - ghcr.io/lufox-digital/docker-ftp-server:latest
   on_success:
     put:                        notification-slack
     params:
