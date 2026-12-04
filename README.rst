@@ -31,7 +31,7 @@ Run directly with Docker CLI:
     -e USERS=user1:pass1;user2:pass2 \
     -v "$(pwd)/data:/home" \
     -p "20:20" -p "21:21" -p "10090-10100:10090-10100" \
-    ghcr.io/netresearch/docker-ftp-server
+    ghcr.io/lufox-digital/docker-ftp-server
 
 
 To run with docker-compose, you need to create your own docker-compose.yml:
@@ -39,7 +39,7 @@ To run with docker-compose, you need to create your own docker-compose.yml:
 .. code-block:: yaml
 
   ftp:
-    image: ghcr.io/netresearch/docker-ftp-server
+    image: ghcr.io/lufox-digital/docker-ftp-server
     environment:
       - USERS=user1:pass1;user2:pass2
     volumes:
@@ -81,7 +81,7 @@ If the transfer log is enabled it will be stored in /var/log/vsftp.log within th
 Supply chain metadata
 ---------------------
 
-Images published to ``ghcr.io/netresearch/docker-ftp-server`` by the current publish
+Images published to ``ghcr.io/lufox-digital/docker-ftp-server`` by the current publish
 workflow carry BuildKit in-image attestations: an SPDX SBOM and SLSA build provenance
 (``mode=max``). They are bound to the image digest and are retained for the lifetime of
 the image, not for a workflow-artifact retention window.
@@ -94,7 +94,7 @@ than assuming; the attestation manifests of an image are listed by
 .. code-block:: shell
 
   docker buildx imagetools inspect \
-    ghcr.io/netresearch/docker-ftp-server:latest \
+    ghcr.io/lufox-digital/docker-ftp-server:latest \
     --raw
 
 SPDX SBOM:
@@ -102,7 +102,7 @@ SPDX SBOM:
 .. code-block:: shell
 
   docker buildx imagetools inspect \
-    ghcr.io/netresearch/docker-ftp-server:latest \
+    ghcr.io/lufox-digital/docker-ftp-server:latest \
     --format '{{ json .SBOM }}'
 
 SLSA build provenance (``mode=max``):
@@ -110,7 +110,7 @@ SLSA build provenance (``mode=max``):
 .. code-block:: shell
 
   docker buildx imagetools inspect \
-    ghcr.io/netresearch/docker-ftp-server:latest \
+    ghcr.io/lufox-digital/docker-ftp-server:latest \
     --format '{{ json .Provenance }}'
 
 The publish workflow previously also uploaded the SBOM as a downloadable ``sbom``

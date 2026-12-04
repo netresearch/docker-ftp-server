@@ -1,6 +1,6 @@
 services:
   ftp:
-    image: ghcr.io/netresearch/docker-ftp-server
+    image: ghcr.io/lufox-digital/docker-ftp-server
     build: .
     environment:
       - USERS=foo:tGpvcxMKCEcEP8d9lMfnQ3bQcdLj6tFl;bar:ji7U9U6Wh6TA3ymuL6IJjeqxM8Qkcs46

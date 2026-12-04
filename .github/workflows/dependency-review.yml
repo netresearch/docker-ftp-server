@@ -14,7 +14,7 @@ jobs:
   # Dependency review via the org's shared reusable, so the pinned action
   # version is maintained centrally instead of bumped per-repo.
   dependency-review:
-    uses: netresearch/.github/.github/workflows/dependency-review.yml@main
+    uses: lufox-digital/.github/.github/workflows/dependency-review.yml@main
     permissions:
       contents: read
       pull-requests: write
