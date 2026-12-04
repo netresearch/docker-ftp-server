@@ -1,5 +1,5 @@
-Netresearch Docker image to provide a FTP server
-================================================
+Lufox Docker image to provide a FTP server
+==========================================
 
 This image provides a FTP server for multiple users which can be freely defined
 and are created on startup and have the purpose to provide a central ftp service for other docker containers.
